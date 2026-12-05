@@ -5,7 +5,7 @@
 
   "name": "openclaw-e2e",
   "version": "0.2.4",
-  "title": "OpenClaw",
+  "title": "OpenClaw (e2e)",
   "description": "A personal AI agent you text over iMessage, built on OpenClaw.",
   "icon": "./icon.svg",
   "categories": ["assistant"],
