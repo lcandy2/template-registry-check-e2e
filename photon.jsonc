@@ -3,7 +3,7 @@
   "specVersion": 1,
   "compatibilityDate": "2026-10-13",
 
-  "name": "openclaw",
+  "name": "openclaw-e2e",
   "version": "0.2.4",
   "title": "OpenClaw",
   "description": "A personal AI agent you text over iMessage, built on OpenClaw.",
@@ -11,7 +11,7 @@
   "categories": ["assistant"],
   "author": { "name": "Photon", "url": "https://photon.codes" },
   "license": "MIT",
-  "links": { "docs": "./README.md" },
+  "links": { "docs": "./README.md", "source": "https://github.com/lcandy2/template-registry-check-e2e" },
 
   "channels": [{ "type": "imessage", "lines": ["shared", "dedicated"], "defaultLine": "shared" }],
 
